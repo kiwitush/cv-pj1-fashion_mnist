@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__pencil"
+    ]
+  },
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "sk-885b480d715e4c5c93fb585f83ebc453",
+    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+    "ANTHROPIC_MODEL": "deepseek-reasoner"
+  }
+}
